@@ -16,19 +16,26 @@ body {
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
 
+.contenedor{
+  background-color: #fdfcfc;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  box-shadow: 0 8px 20px rgba(253, 253, 253, 0.2);
+}
+
 .foto {
   width: 150px;
   height: 150px;
   border-radius: 50%;
-  display: block;
-  margin: 0 auto 20px;
   object-fit: cover;
-
+  border: 3px solid rgb(89, 89, 94);
+  box-shadow: 0 0 10px gray;
 }
 
 h1 {
   text-align: center;
-  color: #4e73df;
+  color: #1cc88a;
   font-size: 28px;
   margin: 20px 10px;
   line-height: 1.3;
